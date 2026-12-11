@@ -11,8 +11,8 @@ Desarrollo web y software a medida para PyMEs, comercios y clubes — **de la id
 <br />
 
 <p>
-  <a href="https://arecotech.com.ar">
-    <img src="https://img.shields.io/badge/Portfolio-arecotech.com.ar-C9922B?style=for-the-badge&logo=googlechrome&logoColor=17181A" alt="Portfolio Arecotech" />
+  <a href="https://dev.arecotech.com.ar">
+    <img src="https://img.shields.io/badge/Portfolio-dev.arecotech.com.ar-C9922B?style=for-the-badge&logo=googlechrome&logoColor=17181A" alt="Portfolio de Juan Ignacio Punte" />
   </a>
   <a href="https://www.linkedin.com/in/juanigpunte/">
     <img src="https://img.shields.io/badge/LinkedIn-juanigpunte-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -56,7 +56,8 @@ Sistema de caja y gestión comercial diseñado para comercios con balanza, prepa
 
 | Proyecto | Tipo | Qué resuelve | Enlace |
 | :--- | :--- | :--- | :--- |
-| **Arecotech** | Portfolio y marca personal | Estudio de desarrollo web y software a medida para PyMEs, comercios y clubes | [arecotech.com.ar ↗](https://arecotech.com.ar) |
+| **Portfolio** | Portfolio personal | Selección de sistemas, webs, landings y apps que desarrollé | [dev.arecotech.com.ar ↗](https://dev.arecotech.com.ar) |
+| **Arecotech** | Marca y estudio de desarrollo | Estudio de desarrollo web y software a medida para PyMEs, comercios y clubes | [arecotech.com.ar ↗](https://arecotech.com.ar) |
 | **ERP Arecotech** | Sistema de gestión | Presupuestos, clientes y facturación en un solo lugar | [erp.arecotech.com.ar ↗](https://arc.arecotech.com.ar) |
 | **Gym Arecotech** | Software para gimnasios | Gestión de socios, cuotas y control de acceso por DNI en recepción | [gym.arecotech.com.ar ↗](https://gym.arecotech.com.ar/demo/) |
 | **Club Huracán** | Sistema a medida | Cobros, padrón de socios y contabilidad del club | *Sistema privado* |
